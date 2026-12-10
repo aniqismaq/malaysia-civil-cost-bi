@@ -45,21 +45,27 @@ python run_pipeline.py
 # Or reuse existing data/raw/*.csv files offline:
 python run_pipeline.py --skip-ingest
 
-# Run all 16 automated integrity, reconciliation & statistical-invariant tests:
+# Launch the 6-page interactive Streamlit BI application locally:
+streamlit run app.py
+
+# Run all 17 automated integrity, reconciliation & Streamlit AppTest checks:
 pytest -v
 ```
+
+*(For Streamlit Community Cloud deployment, point the app entrypoint to `app.py` on branch `main`; `app.py` reads strictly from tracked `data/marts/*.csv`, `outputs/reports/*.json`, and `powerbi/*` artifacts.)*
 
 ---
 
 ## Repository Contents
 
+* `app.py` & `.streamlit/config.toml` — 6-page Swiss-editorial Streamlit BI dashboard (verified via `AppTest`).
 * `run_pipeline.py` — Single reproducible pipeline entrypoint.
 * `sql/` — DuckDB Star Schema (`01_build_star_schema.sql`), window-function analytical marts (`02_analytical_marts.sql`), and **18 business SQL queries (`03_business_queries.sql`)**.
-* `scripts/` — Modular ingestion, DuckDB warehouse + 20-KPI reconciliation, statistical/ML/forecasting engine, chart/cover generator, web cube exporter, and ReportLab PDF builder.
+* `scripts/` — Modular ingestion, DuckDB warehouse + 20-KPI reconciliation, statistical/ML/forecasting engine, chart/cover/diagram generators, web cube exporter, and ReportLab PDF builder.
 * `powerbi/` — Governed DAX Measure Catalog (`malaysia_civil_dax_measures.txt`) and Swiss-editorial Power BI theme (`malaysia_civil_theme.json`).
 * `docs/` — [eda_summary.md](docs/eda_summary.md) & [powerbi_blueprint.md](docs/powerbi_blueprint.md).
-* `outputs/` — `charts/` (cover + 8 PNGs), `reports/` (Executive PDF, 20-KPI reconciliation ledger, stats JSONs), and `web/civil_interactive_cube.json`.
-* `tests/test_pipeline_integrity.py` — 16 automated pytest validations.
+* `outputs/` — `charts/` (cover + 9 PNGs incl. Power BI Assembly Pipeline diagram), `reports/` (Executive PDF, 20-KPI reconciliation ledger, stats JSONs), and `web/civil_interactive_cube.json`.
+* `tests/` — `test_pipeline_integrity.py` (16 checks) + `test_streamlit_app.py` (6-page AppTest).
 
 ---
 

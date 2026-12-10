@@ -37,6 +37,7 @@ def main() -> None:
     _run_script("04_visualizations_and_cover.py", "main")
     _run_script("05_export_web_cube.py", "export_web_cube")
     _run_script("06_generate_executive_pdf.py", "build_pdf")
+    _run_script("07_generate_powerbi_pipeline_diagram.py", "build_diagram")
     print("\n[SUCCESS] Full Malaysia Civil & Structural Cost Intelligence pipeline complete.")
 
 
