@@ -1,0 +1,11 @@
+building,category_label,structural_system,is_piling,in_peninsular,in_east_malaysia
+rc_1_storey,Single-Storey RC Building,Reinforced Concrete,0,1,1
+rc_2_4_storey_flat_roof,2-4 Storey RC (Flat Roof),Reinforced Concrete,0,1,1
+rc_2_4_storey_pitched_roof,2-4 Storey RC (Pitched Roof),Reinforced Concrete,0,1,1
+rc_5_storey_accommodation,5+ Storey RC (Accommodation),Reinforced Concrete,0,1,1
+rc_5_storey_office,5+ Storey RC (Office),Reinforced Concrete,0,1,1
+rc_piling,Reinforced Concrete Piling,Reinforced Concrete,1,1,1
+steel_frame_building,Steel Frame Building,Steel Frame,0,0,1
+steel_frame_tower,Steel Frame Tower,Steel Frame,0,0,1
+timber_building,Timber Building,Timber,0,1,1
+timber_piling,Timber Piling,Timber,1,1,1

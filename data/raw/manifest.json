@@ -1,0 +1,72 @@
+{
+  "ingested_at_utc": "2026-12-10T07:54:31.378536+00:00",
+  "source": "Department of Statistics Malaysia (OpenDOSM / JKR / CIDB)",
+  "license": "CC-BY-4.0",
+  "datasets": [
+    {
+      "name": "bci_building_peninsular",
+      "url": "https://storage.dosm.gov.my/bci/bci_building_peninsular.csv",
+      "file": "data/raw/bci_building_peninsular.csv",
+      "row_count": 10560,
+      "columns": [
+        "date",
+        "building",
+        "region",
+        "index_excl_steel",
+        "index_incl_steel"
+      ],
+      "min_date": "2008-07-01",
+      "max_date": "2026-10-01",
+      "sha256": "683cba456b6b1a4daee61d1e9ab644071355ab20d04fdae21c3b70e761ab0aa6"
+    },
+    {
+      "name": "bci_building_sabah_sarawak",
+      "url": "https://storage.dosm.gov.my/bci/bci_building_sabah_sarawak.csv",
+      "file": "data/raw/bci_building_sabah_sarawak.csv",
+      "row_count": 12342,
+      "columns": [
+        "date",
+        "building",
+        "region",
+        "index_excl_steel",
+        "index_incl_steel"
+      ],
+      "min_date": "2008-01-01",
+      "max_date": "2026-10-01",
+      "sha256": "f29a1297936865d9a445cc35c84d5b7a9dfc4190ca5f21182b7a17bf9b5327a8"
+    },
+    {
+      "name": "bci_civil_peninsular",
+      "url": "https://storage.dosm.gov.my/bci/bci_civil_peninsular.csv",
+      "file": "data/raw/bci_civil_peninsular.csv",
+      "row_count": 41497,
+      "columns": [
+        "date",
+        "item",
+        "unit",
+        "region",
+        "price"
+      ],
+      "min_date": "2008-01-01",
+      "max_date": "2026-10-01",
+      "sha256": "d234a31609f8722939968de749502d62cf308f5318f3093eb4f8e792bec67703"
+    },
+    {
+      "name": "bci_civil_sabah_sarawak",
+      "url": "https://storage.dosm.gov.my/bci/bci_civil_sabah_sarawak.csv",
+      "file": "data/raw/bci_civil_sabah_sarawak.csv",
+      "row_count": 63254,
+      "columns": [
+        "date",
+        "item",
+        "unit",
+        "region",
+        "price"
+      ],
+      "min_date": "2008-01-01",
+      "max_date": "2026-10-01",
+      "sha256": "22ea7a165e6300b07499124cd0140f1a7f6d745eab301b279c11dea675808d33"
+    }
+  ],
+  "total_rows": 127653
+}

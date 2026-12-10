@@ -1,0 +1,86 @@
+{
+  "generated_at_utc": "2026-12-10T07:54:44.320346+00:00",
+  "correction_method": "Benjamini-Hochberg FDR (alpha = 0.05)",
+  "total_tests": 6,
+  "significant_count": 6,
+  "tests": [
+    {
+      "test_id": "H1",
+      "hypothesis": "East Malaysia pays a significant monthly price premium over Central Peninsular for High-Tensile Rebar (steel_ht_16_25mm).",
+      "method": "Paired monthly t-test + 1,000-resample Bootstrap 95% CI",
+      "sample_n": 226,
+      "statistic": 27.406,
+      "effect_size": "+RM 361.38/t (+14.75% avg)",
+      "ci_95": "[+RM 334.91, +RM 387.56]",
+      "p_value": 1.2186492820196814e-73,
+      "q_value_bh_fdr": 1.8279739230295223e-73,
+      "significant_fdr_05": true,
+      "verdict": "Confirmed \u2014 persistent structural rebar logistics premium"
+    },
+    {
+      "test_id": "H2",
+      "hypothesis": "East Malaysia carries a significant price premium over Central Peninsular for 20mm Granite Aggregate.",
+      "method": "Paired monthly t-test + 1,000-resample Bootstrap 95% CI",
+      "sample_n": 226,
+      "statistic": 80.587,
+      "effect_size": "+RM 19.64/t (+64.97% avg)",
+      "ci_95": "[+RM 19.14, +RM 20.11]",
+      "p_value": 6.026028893851244e-168,
+      "q_value_bh_fdr": 1.2052057787702488e-167,
+      "significant_fdr_05": true,
+      "verdict": "Confirmed \u2014 steep quarry/aggregate supply differential"
+    },
+    {
+      "test_id": "H3",
+      "hypothesis": "Sarawak River Sand (sand_river) trades at a significant discount vs Central Peninsular (contrasting quarry granite).",
+      "method": "Paired monthly t-test + 1,000-resample Bootstrap 95% CI",
+      "sample_n": 226,
+      "statistic": -24.037,
+      "effect_size": "RM -18.57/t (-33.73% avg)",
+      "ci_95": "[RM -20.13, RM -17.07]",
+      "p_value": 4.465946815486012e-64,
+      "q_value_bh_fdr": 5.3591361785832144e-64,
+      "significant_fdr_05": true,
+      "verdict": "Confirmed \u2014 regional geological nuance invalidates flat +East MY markups"
+    },
+    {
+      "test_id": "H4",
+      "hypothesis": "COVID & Supply Shock tender starts (2020\u20132022) suffered higher 24-month VOP escalation than Pre-COVID (2008\u20132019).",
+      "method": "Mann-Whitney U + Bootstrap 95% CI on median diff",
+      "sample_n": 14004,
+      "statistic": 23126777.0,
+      "effect_size": "+8.79 pp median 24M escalation",
+      "ci_95": "[+8.35 pp, +9.20 pp]",
+      "p_value": 3.544243330201843e-281,
+      "q_value_bh_fdr": 1.063272999060553e-280,
+      "significant_fdr_05": true,
+      "verdict": "Confirmed \u2014 fixed-price lump-sum contracts without VOP lost ~11.3% median escalation"
+    },
+    {
+      "test_id": "H5",
+      "hypothesis": "Post-Rebase tender starts (2023+) experienced significant 24-month escalation moderation vs 2020\u20132022 shock starts.",
+      "method": "Mann-Whitney U + Bootstrap 95% CI on median diff",
+      "sample_n": 4698,
+      "statistic": 519960.0,
+      "effect_size": "-11.88 pp median 24M shift",
+      "ci_95": "[-12.31 pp, -11.41 pp]",
+      "p_value": 0.0,
+      "q_value_bh_fdr": 0.0,
+      "significant_fdr_05": true,
+      "verdict": "Confirmed \u2014 index escalation cooled sharply post-Jan 2023"
+    },
+    {
+      "test_id": "H6",
+      "hypothesis": "Cumulative Jan 2019\u2013Oct 2026 BCI escalation differs significantly across RC, Steel Frame, and Timber systems.",
+      "method": "Kruskal-Wallis H-test across structural systems",
+      "sample_n": 102,
+      "statistic": 9.294,
+      "effect_size": "RC 21.6% vs Steel 16.2% vs Timber 26.4%",
+      "ci_95": "Non-parametric omnibus test",
+      "p_value": 0.00959095021224049,
+      "q_value_bh_fdr": 0.00959095021224049,
+      "significant_fdr_05": true,
+      "verdict": "Confirmed \u2014 structural system mix drives distinct cost sensitivity"
+    }
+  ]
+}

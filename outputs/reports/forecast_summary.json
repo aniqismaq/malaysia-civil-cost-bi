@@ -1,0 +1,968 @@
+{
+  "generated_at_utc": "2026-12-10T07:54:51.371367+00:00",
+  "cv_protocol": "4-fold expanding-window rolling-origin CV (6-month horizon per fold, 2,000-path bootstrap PI)",
+  "series": {
+    "peninsular_rc": {
+      "series_label": "Peninsular Malaysia \u2014 Reinforced Concrete BCI",
+      "observations": 215,
+      "history_range": "2008-12-01 to 2026-10-01",
+      "forecast_horizon": "2026-11-01 to 2027-04-01",
+      "winning_model": "Naive",
+      "winner_cv_mase": 0.1577,
+      "winner_cv_mape_pct": 0.689,
+      "winner_latest_holdout_mape_pct": 0.732,
+      "end_of_horizon_point": 105.73,
+      "end_of_horizon_95_pi": [
+        100.6,
+        110.32
+      ],
+      "model_benchmark": [
+        {
+          "model": "Naive",
+          "cv_4fold_rmse": 0.9386,
+          "cv_4fold_mape_pct": 0.689,
+          "cv_4fold_mase": 0.1577,
+          "latest_holdout_mape_pct": 0.732
+        },
+        {
+          "model": "Holt Linear",
+          "cv_4fold_rmse": 1.0462,
+          "cv_4fold_mape_pct": 0.691,
+          "cv_4fold_mase": 0.1605,
+          "latest_holdout_mape_pct": 1.363
+        },
+        {
+          "model": "Drift",
+          "cv_4fold_rmse": 1.1461,
+          "cv_4fold_mape_pct": 0.828,
+          "cv_4fold_mase": 0.1847,
+          "latest_holdout_mape_pct": 0.561
+        },
+        {
+          "model": "Holt-Winters (Add/Mul)",
+          "cv_4fold_rmse": 1.7007,
+          "cv_4fold_mape_pct": 1.295,
+          "cv_4fold_mase": 0.2944,
+          "latest_holdout_mape_pct": 1.15
+        },
+        {
+          "model": "Holt-Winters (Add/Add)",
+          "cv_4fold_rmse": 1.762,
+          "cv_4fold_mape_pct": 1.306,
+          "cv_4fold_mase": 0.2984,
+          "latest_holdout_mape_pct": 1.537
+        },
+        {
+          "model": "Seasonal Naive (12M)",
+          "cv_4fold_rmse": 2.7088,
+          "cv_4fold_mape_pct": 2.027,
+          "cv_4fold_mase": 0.4732,
+          "latest_holdout_mape_pct": 4.302
+        }
+      ],
+      "series_points": [
+        {
+          "date_key": "2023-11-01",
+          "record_type": "actual",
+          "actual": 102.325,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2023-12-01",
+          "record_type": "actual",
+          "actual": 102.625,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-01-01",
+          "record_type": "actual",
+          "actual": 102.942,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-02-01",
+          "record_type": "actual",
+          "actual": 103.044,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-03-01",
+          "record_type": "actual",
+          "actual": 103.061,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-04-01",
+          "record_type": "actual",
+          "actual": 103.133,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-05-01",
+          "record_type": "actual",
+          "actual": 103.281,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-06-01",
+          "record_type": "actual",
+          "actual": 103.369,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-07-01",
+          "record_type": "actual",
+          "actual": 103.603,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-08-01",
+          "record_type": "actual",
+          "actual": 103.992,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-09-01",
+          "record_type": "actual",
+          "actual": 103.492,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-10-01",
+          "record_type": "actual",
+          "actual": 103.208,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-11-01",
+          "record_type": "actual",
+          "actual": 103.175,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-12-01",
+          "record_type": "actual",
+          "actual": 102.836,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-01-01",
+          "record_type": "actual",
+          "actual": 102.297,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-02-01",
+          "record_type": "actual",
+          "actual": 102.139,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-03-01",
+          "record_type": "actual",
+          "actual": 101.994,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-04-01",
+          "record_type": "actual",
+          "actual": 101.883,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-05-01",
+          "record_type": "actual",
+          "actual": 101.792,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-06-01",
+          "record_type": "actual",
+          "actual": 101.569,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-07-01",
+          "record_type": "actual",
+          "actual": 101.767,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-08-01",
+          "record_type": "actual",
+          "actual": 101.822,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-09-01",
+          "record_type": "actual",
+          "actual": 102.097,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-10-01",
+          "record_type": "actual",
+          "actual": 103.05,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-11-01",
+          "record_type": "actual",
+          "actual": 103.117,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-12-01",
+          "record_type": "actual",
+          "actual": 103.656,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-01-01",
+          "record_type": "actual",
+          "actual": 103.792,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-02-01",
+          "record_type": "actual",
+          "actual": 103.694,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-03-01",
+          "record_type": "actual",
+          "actual": 103.828,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-04-01",
+          "record_type": "actual",
+          "actual": 105.872,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-05-01",
+          "record_type": "backtest",
+          "actual": 106.558,
+          "forecast": 105.872,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-06-01",
+          "record_type": "backtest",
+          "actual": 106.825,
+          "forecast": 105.872,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-07-01",
+          "record_type": "backtest",
+          "actual": 107.125,
+          "forecast": 105.872,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-08-01",
+          "record_type": "backtest",
+          "actual": 106.814,
+          "forecast": 105.872,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-09-01",
+          "record_type": "backtest",
+          "actual": 106.586,
+          "forecast": 105.872,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-10-01",
+          "record_type": "backtest",
+          "actual": 105.728,
+          "forecast": 105.872,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-11-01",
+          "record_type": "forecast",
+          "actual": null,
+          "forecast": 105.728,
+          "lower_80": 105.064,
+          "upper_80": 106.806,
+          "lower_95": 104.117,
+          "upper_95": 107.783
+        },
+        {
+          "date_key": "2026-12-01",
+          "record_type": "forecast",
+          "actual": null,
+          "forecast": 105.728,
+          "lower_80": 104.407,
+          "upper_80": 107.445,
+          "lower_95": 103.095,
+          "upper_95": 108.602
+        },
+        {
+          "date_key": "2027-01-01",
+          "record_type": "forecast",
+          "actual": null,
+          "forecast": 105.728,
+          "lower_80": 103.997,
+          "upper_80": 107.809,
+          "lower_95": 101.453,
+          "upper_95": 109.062
+        },
+        {
+          "date_key": "2027-02-01",
+          "record_type": "forecast",
+          "actual": null,
+          "forecast": 105.728,
+          "lower_80": 103.649,
+          "upper_80": 108.083,
+          "lower_95": 101.123,
+          "upper_95": 109.358
+        },
+        {
+          "date_key": "2027-03-01",
+          "record_type": "forecast",
+          "actual": null,
+          "forecast": 105.728,
+          "lower_80": 103.381,
+          "upper_80": 108.306,
+          "lower_95": 100.674,
+          "upper_95": 109.604
+        },
+        {
+          "date_key": "2027-04-01",
+          "record_type": "forecast",
+          "actual": null,
+          "forecast": 105.728,
+          "lower_80": 103.098,
+          "upper_80": 108.406,
+          "lower_95": 100.599,
+          "upper_95": 110.322
+        }
+      ]
+    },
+    "east_my_rc": {
+      "series_label": "East Malaysia (Sabah & Sarawak) \u2014 Reinforced Concrete BCI",
+      "observations": 222,
+      "history_range": "2008-05-01 to 2026-10-01",
+      "forecast_horizon": "2026-11-01 to 2027-04-01",
+      "winning_model": "Holt-Winters (Add/Add)",
+      "winner_cv_mase": 0.3034,
+      "winner_cv_mape_pct": 0.629,
+      "winner_latest_holdout_mape_pct": 0.255,
+      "end_of_horizon_point": 101.55,
+      "end_of_horizon_95_pi": [
+        97.36,
+        105.83
+      ],
+      "model_benchmark": [
+        {
+          "model": "Holt-Winters (Add/Add)",
+          "cv_4fold_rmse": 0.7985,
+          "cv_4fold_mape_pct": 0.629,
+          "cv_4fold_mase": 0.3034,
+          "latest_holdout_mape_pct": 0.255
+        },
+        {
+          "model": "Naive",
+          "cv_4fold_rmse": 0.6939,
+          "cv_4fold_mape_pct": 0.626,
+          "cv_4fold_mase": 0.3056,
+          "latest_holdout_mape_pct": 0.85
+        },
+        {
+          "model": "Drift",
+          "cv_4fold_rmse": 0.8222,
+          "cv_4fold_mape_pct": 0.749,
+          "cv_4fold_mase": 0.3625,
+          "latest_holdout_mape_pct": 0.513
+        },
+        {
+          "model": "Holt Linear",
+          "cv_4fold_rmse": 1.0817,
+          "cv_4fold_mape_pct": 0.812,
+          "cv_4fold_mase": 0.3992,
+          "latest_holdout_mape_pct": 1.553
+        },
+        {
+          "model": "Holt-Winters (Add/Mul)",
+          "cv_4fold_rmse": 1.3025,
+          "cv_4fold_mape_pct": 1.034,
+          "cv_4fold_mase": 0.5068,
+          "latest_holdout_mape_pct": 1.865
+        },
+        {
+          "model": "Seasonal Naive (12M)",
+          "cv_4fold_rmse": 1.7955,
+          "cv_4fold_mape_pct": 1.625,
+          "cv_4fold_mase": 0.7941,
+          "latest_holdout_mape_pct": 2.443
+        }
+      ],
+      "series_points": [
+        {
+          "date_key": "2023-11-01",
+          "record_type": "actual",
+          "actual": 100.222,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2023-12-01",
+          "record_type": "actual",
+          "actual": 100.292,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-01-01",
+          "record_type": "actual",
+          "actual": 100.114,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-02-01",
+          "record_type": "actual",
+          "actual": 100.372,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-03-01",
+          "record_type": "actual",
+          "actual": 100.494,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-04-01",
+          "record_type": "actual",
+          "actual": 100.517,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-05-01",
+          "record_type": "actual",
+          "actual": 100.592,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-06-01",
+          "record_type": "actual",
+          "actual": 100.642,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-07-01",
+          "record_type": "actual",
+          "actual": 100.639,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-08-01",
+          "record_type": "actual",
+          "actual": 100.489,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-09-01",
+          "record_type": "actual",
+          "actual": 100.319,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-10-01",
+          "record_type": "actual",
+          "actual": 99.878,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-11-01",
+          "record_type": "actual",
+          "actual": 99.897,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2024-12-01",
+          "record_type": "actual",
+          "actual": 99.392,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-01-01",
+          "record_type": "actual",
+          "actual": 99.131,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-02-01",
+          "record_type": "actual",
+          "actual": 99.383,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-03-01",
+          "record_type": "actual",
+          "actual": 99.072,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-04-01",
+          "record_type": "actual",
+          "actual": 98.856,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-05-01",
+          "record_type": "actual",
+          "actual": 98.533,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-06-01",
+          "record_type": "actual",
+          "actual": 98.231,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-07-01",
+          "record_type": "actual",
+          "actual": 97.997,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-08-01",
+          "record_type": "actual",
+          "actual": 98.103,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-09-01",
+          "record_type": "actual",
+          "actual": 98.5,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-10-01",
+          "record_type": "actual",
+          "actual": 98.944,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-11-01",
+          "record_type": "actual",
+          "actual": 98.533,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2025-12-01",
+          "record_type": "actual",
+          "actual": 98.717,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-01-01",
+          "record_type": "actual",
+          "actual": 98.25,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-02-01",
+          "record_type": "actual",
+          "actual": 98.361,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-03-01",
+          "record_type": "actual",
+          "actual": 98.672,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-04-01",
+          "record_type": "actual",
+          "actual": 99.992,
+          "forecast": null,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-05-01",
+          "record_type": "backtest",
+          "actual": 100.594,
+          "forecast": 100.202,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-06-01",
+          "record_type": "backtest",
+          "actual": 100.644,
+          "forecast": 100.56,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-07-01",
+          "record_type": "backtest",
+          "actual": 100.717,
+          "forecast": 100.712,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-08-01",
+          "record_type": "backtest",
+          "actual": 101.175,
+          "forecast": 100.745,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-09-01",
+          "record_type": "backtest",
+          "actual": 101.003,
+          "forecast": 100.764,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-10-01",
+          "record_type": "backtest",
+          "actual": 100.961,
+          "forecast": 100.571,
+          "lower_80": null,
+          "upper_80": null,
+          "lower_95": null,
+          "upper_95": null
+        },
+        {
+          "date_key": "2026-11-01",
+          "record_type": "forecast",
+          "actual": null,
+          "forecast": 100.753,
+          "lower_80": 99.68,
+          "upper_80": 101.909,
+          "lower_95": 99.115,
+          "upper_95": 102.556
+        },
+        {
+          "date_key": "2026-12-01",
+          "record_type": "forecast",
+          "actual": null,
+          "forecast": 100.55,
+          "lower_80": 99.015,
+          "upper_80": 102.159,
+          "lower_95": 98.219,
+          "upper_95": 103.063
+        },
+        {
+          "date_key": "2027-01-01",
+          "record_type": "forecast",
+          "actual": null,
+          "forecast": 100.652,
+          "lower_80": 98.725,
+          "upper_80": 102.632,
+          "lower_95": 97.691,
+          "upper_95": 103.618
+        },
+        {
+          "date_key": "2027-02-01",
+          "record_type": "forecast",
+          "actual": null,
+          "forecast": 100.979,
+          "lower_80": 98.725,
+          "upper_80": 103.289,
+          "lower_95": 97.526,
+          "upper_95": 104.566
+        },
+        {
+          "date_key": "2027-03-01",
+          "record_type": "forecast",
+          "actual": null,
+          "forecast": 101.147,
+          "lower_80": 98.669,
+          "upper_80": 103.63,
+          "lower_95": 97.448,
+          "upper_95": 105.205
+        },
+        {
+          "date_key": "2027-04-01",
+          "record_type": "forecast",
+          "actual": null,
+          "forecast": 101.554,
+          "lower_80": 98.836,
+          "upper_80": 104.278,
+          "lower_95": 97.361,
+          "upper_95": 105.832
+        }
+      ]
+    }
+  }
+}

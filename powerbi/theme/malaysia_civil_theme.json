@@ -1,0 +1,56 @@
+{
+  "name": "Malaysia Civil Cost Intelligence — Swiss Editorial",
+  "dataColors": [
+    "#111827",
+    "#1F4E78",
+    "#C2410C",
+    "#0F766E",
+    "#64748B",
+    "#6D28D9",
+    "#BE185D",
+    "#334155"
+  ],
+  "background": "#F5F3EE",
+  "foreground": "#111827",
+  "tableAccent": "#111827",
+  "good": "#0F766E",
+  "neutral": "#64748B",
+  "bad": "#C2410C",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            }
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#CBD5E1"
+              }
+            },
+            "radius": 2
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#111827"
+              }
+            },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 12
+          }
+        ]
+      }
+    }
+  }
+}

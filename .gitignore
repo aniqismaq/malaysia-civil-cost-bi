@@ -1,0 +1,17 @@
+# Raw & binary warehouse artifacts (reproducible via python run_pipeline.py)
+data/raw/*.csv
+data/warehouse.db
+data/warehouse.duckdb
+data/warehouse.duckdb.wal
+
+# Python caches & environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/

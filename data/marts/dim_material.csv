@@ -1,0 +1,79 @@
+item,unit,material_label,material_group,is_structural_core
+bitumen_60_70,RM per tonne,Bitumen 60 70,Bitumen & Premix,0
+brc_a10,RM per kg,Brc a10,BRC Fabric Reinforcement,1
+brc_a4,RM per kg,Brc a4,BRC Fabric Reinforcement,1
+brc_a5,RM per kg,Brc a5,BRC Fabric Reinforcement,1
+brc_a6,RM per kg,Brc a6,BRC Fabric Reinforcement,1
+brc_a7,RM per kg,Brc a7,BRC Fabric Reinforcement,1
+brc_a8,RM per kg,Brc a8,BRC Fabric Reinforcement,1
+brc_a9,RM per kg,Brc a9,BRC Fabric Reinforcement,1
+brc_b10,RM per kg,Brc b10,BRC Fabric Reinforcement,1
+brc_b12,RM per kg,Brc b12,BRC Fabric Reinforcement,1
+brc_b5,RM per kg,Brc b5,BRC Fabric Reinforcement,1
+brc_b6,RM per kg,Brc b6,BRC Fabric Reinforcement,1
+brc_b7,RM per kg,Brc b7,BRC Fabric Reinforcement,1
+brc_b8,RM per kg,Brc b8,BRC Fabric Reinforcement,1
+brc_b9,RM per kg,Brc b9,BRC Fabric Reinforcement,1
+brc_c10,RM per kg,Brc c10,BRC Fabric Reinforcement,1
+brc_c5,RM per kg,Brc c5,BRC Fabric Reinforcement,1
+brc_c6,RM per kg,Brc c6,BRC Fabric Reinforcement,1
+brc_c7,RM per kg,Brc c7,BRC Fabric Reinforcement,1
+brc_c8,RM per kg,Brc c8,BRC Fabric Reinforcement,1
+brc_c9,RM per kg,Brc c9,BRC Fabric Reinforcement,1
+brc_da10,RM per kg,Brc da10,BRC Fabric Reinforcement,1
+brc_da4,RM per kg,Brc da4,BRC Fabric Reinforcement,1
+brc_da5,RM per kg,Brc da5,BRC Fabric Reinforcement,1
+brc_da6,RM per kg,Brc da6,BRC Fabric Reinforcement,1
+brc_da7,RM per kg,Brc da7,BRC Fabric Reinforcement,1
+brc_da8,RM per kg,Brc da8,BRC Fabric Reinforcement,1
+brc_da9,RM per kg,Brc da9,BRC Fabric Reinforcement,1
+cement,RM per 50kg bag,Cement,Cement,1
+crusher_run,RM per tonne,Crusher run,Aggregates & Sand,1
+granite_10mm,RM per tonne,Granite 10mm,Aggregates & Sand,1
+granite_20mm,RM per tonne,Granite 20mm,Aggregates & Sand,1
+granite_40mm,RM per tonne,Granite 40mm,Aggregates & Sand,1
+guardrail_double_1.95m,RM per metre,Guardrail double 1.95m,Road Guardrails,0
+guardrail_double_3.80m,RM per metre,Guardrail double 3.80m,Road Guardrails,0
+guardrail_single_1.95m,RM per metre,Guardrail single 1.95m,Road Guardrails,0
+guardrail_single_3.80m,RM per metre,Guardrail single 3.80m,Road Guardrails,0
+limestone_20mm,RM per tonne,Limestone 20mm,Aggregates & Sand,1
+premix_ac10,RM per tonne,Premix ac10,Bitumen & Premix,0
+premix_ac14,RM per tonne,Premix ac14,Bitumen & Premix,0
+premix_ac28,RM per tonne,Premix ac28,Bitumen & Premix,0
+premix_acw20,RM per tonne,Premix acw20,Bitumen & Premix,0
+premix_bmb20,RM per tonne,Premix bmb20,Bitumen & Premix,0
+premix_bmb28,RM per tonne,Premix bmb28,Bitumen & Premix,0
+premix_bml10,RM per tonne,Premix bml10,Bitumen & Premix,0
+premix_bmr28,RM per tonne,Premix bmr28,Bitumen & Premix,0
+premix_bmr40,RM per tonne,Premix bmr40,Bitumen & Premix,0
+premix_bmw14,RM per tonne,Premix bmw14,Bitumen & Premix,0
+premix_bmw20,RM per tonne,Premix bmw20,Bitumen & Premix,0
+sand_mining,RM per tonne,Sand mining,Aggregates & Sand,1
+sand_river,RM per tonne,Sand river,Aggregates & Sand,1
+sandstone_20mm,RM per tonne,Sandstone 20mm,Aggregates & Sand,1
+sewer_pipe_abs_force_main_225mm,RM per metre,Sewer pipe abs force main 225mm,Water & Sewer Pipes,0
+sewer_pipe_abs_gravity_110mm,RM per metre,Sewer pipe abs gravity 110mm,Water & Sewer Pipes,0
+sewer_pipe_clay_jacking_225mm,RM per metre,Sewer pipe clay jacking 225mm,Water & Sewer Pipes,0
+sewer_pipe_clay_standard_225mm,RM per metre,Sewer pipe clay standard 225mm,Water & Sewer Pipes,0
+sewer_pipe_concrete_high_alumina_900mm,RM per metre,Sewer pipe concrete high alumina 900mm,Water & Sewer Pipes,0
+sewer_pipe_concrete_sacrificial_900mm,RM per metre,Sewer pipe concrete sacrificial 900mm,Water & Sewer Pipes,0
+sewer_pipe_concrete_unlined_900mm,RM per metre,Sewer pipe concrete unlined 900mm,Water & Sewer Pipes,0
+sewer_pipe_ductile_iron_250mm,RM per metre,Sewer pipe ductile iron 250mm,Water & Sewer Pipes,0
+sewer_pipe_hdpe_profile_150mm,RM per metre,Sewer pipe hdpe profile 150mm,Water & Sewer Pipes,0
+sewer_pipe_hdpe_solid_250mm,RM per metre,Sewer pipe hdpe solid 250mm,Water & Sewer Pipes,0
+sewer_pipe_mild_steel_300mm,RM per metre,Sewer pipe mild steel 300mm,Water & Sewer Pipes,0
+steel_ht_10mm,RM per tonne,Steel ht 10mm,Steel Rebar (HT/MS),1
+steel_ht_12mm,RM per tonne,Steel ht 12mm,Steel Rebar (HT/MS),1
+steel_ht_16_25mm,RM per tonne,Steel ht 16 25mm,Steel Rebar (HT/MS),1
+steel_ht_32mm,RM per tonne,Steel ht 32mm,Steel Rebar (HT/MS),1
+steel_ms_10mm,RM per tonne,Steel ms 10mm,Steel Rebar (HT/MS),1
+steel_ms_12mm,RM per tonne,Steel ms 12mm,Steel Rebar (HT/MS),1
+steel_ms_16mm,RM per tonne,Steel ms 16mm,Steel Rebar (HT/MS),1
+steel_ms_20_25mm,RM per tonne,Steel ms 20 25mm,Steel Rebar (HT/MS),1
+steel_ms_32mm,RM per tonne,Steel ms 32mm,Steel Rebar (HT/MS),1
+water_pipe_ductile_iron_300mm,RM per metre,Water pipe ductile iron 300mm,Water & Sewer Pipes,0
+water_pipe_hdpe_butt_fusion_160mm,RM per metre,Water pipe hdpe butt fusion 160mm,Water & Sewer Pipes,0
+water_pipe_hdpe_compression_25mm,RM per metre,Water pipe hdpe compression 25mm,Water & Sewer Pipes,0
+water_pipe_hdpe_electrofusion_160mm,RM per metre,Water pipe hdpe electrofusion 160mm,Water & Sewer Pipes,0
+water_pipe_mild_steel_300mm,RM per metre,Water pipe mild steel 300mm,Water & Sewer Pipes,0
+water_pipe_stainless_steel_25mm,RM per metre,Water pipe stainless steel 25mm,Water & Sewer Pipes,0

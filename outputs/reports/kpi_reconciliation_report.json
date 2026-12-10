@@ -1,0 +1,169 @@
+{
+  "reconciled_at_utc": "2026-12-10T07:54:40.968309+00:00",
+  "total_kpis": 20,
+  "passed_kpis": 20,
+  "max_abs_variance": 0.0,
+  "overall_status": "PASS",
+  "kpis": [
+    {
+      "kpi": "fact_bci_building_row_count",
+      "duckdb_sql": 22902.0,
+      "pandas_raw": 22902.0,
+      "mart_csv": 22902.0,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "fact_civil_prices_row_count",
+      "duckdb_sql": 104751.0,
+      "pandas_raw": 104751.0,
+      "mart_csv": 104751.0,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "dim_date_row_count",
+      "duckdb_sql": 226.0,
+      "pandas_raw": 226.0,
+      "mart_csv": 226.0,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "dim_region_row_count",
+      "duckdb_sql": 18.0,
+      "pandas_raw": 18.0,
+      "mart_csv": 18.0,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "dim_building_category_row_count",
+      "duckdb_sql": 10.0,
+      "pandas_raw": 10.0,
+      "mart_csv": 10.0,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "dim_material_row_count",
+      "duckdb_sql": 78.0,
+      "pandas_raw": 78.0,
+      "mart_csv": 78.0,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "latest_bci_peninsular_rc_avg_incl_steel",
+      "duckdb_sql": 105.727778,
+      "pandas_raw": 105.727778,
+      "mart_csv": 105.727778,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "latest_bci_sabah_rc_avg_incl_steel",
+      "duckdb_sql": 102.033333,
+      "pandas_raw": 102.033333,
+      "mart_csv": 102.033333,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "latest_bci_sarawak_rc_avg_incl_steel",
+      "duckdb_sql": 99.888889,
+      "pandas_raw": 99.888889,
+      "mart_csv": 99.888889,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "latest_bci_steel_impact_spread_avg",
+      "duckdb_sql": -4.705714,
+      "pandas_raw": -4.705714,
+      "mart_csv": -4.705714,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "latest_peninsular_central_rebar_ht_16_25_rm",
+      "duckdb_sql": 2645.9,
+      "pandas_raw": 2645.9,
+      "mart_csv": 2645.9,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "latest_sabah_rebar_ht_16_25_avg_rm",
+      "duckdb_sql": 3384.933333,
+      "pandas_raw": 3384.933333,
+      "mart_csv": 3384.933333,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "latest_sarawak_rebar_ht_16_25_avg_rm",
+      "duckdb_sql": 3040.729733,
+      "pandas_raw": 3040.729733,
+      "mart_csv": 3040.729733,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "latest_peninsular_central_cement_rm",
+      "duckdb_sql": 25.15,
+      "pandas_raw": 25.15,
+      "mart_csv": 25.15,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "latest_peninsular_central_granite_20mm_rm",
+      "duckdb_sql": 55.0,
+      "pandas_raw": 55.0,
+      "mart_csv": 55.0,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "latest_sabah_granite_20mm_avg_rm",
+      "duckdb_sql": 75.333333,
+      "pandas_raw": 75.333333,
+      "mart_csv": 75.333333,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "latest_sarawak_sand_river_avg_rm",
+      "duckdb_sql": 42.806667,
+      "pandas_raw": 42.806667,
+      "mart_csv": 42.806667,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "latest_peninsular_bitumen_60_70_rm",
+      "duckdb_sql": 3900.0,
+      "pandas_raw": 3900.0,
+      "mart_csv": 3900.0,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "vop_24m_rc_steel_p50_pct",
+      "duckdb_sql": 2.771,
+      "pandas_raw": 2.771,
+      "mart_csv": 2.771,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "kpi": "vop_24m_rc_steel_p90_pct",
+      "duckdb_sql": 16.749,
+      "pandas_raw": 16.749,
+      "mart_csv": 16.749,
+      "max_abs_diff": 0.0,
+      "status": "PASS"
+    }
+  ]
+}

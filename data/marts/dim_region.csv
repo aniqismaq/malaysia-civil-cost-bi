@@ -1,0 +1,19 @@
+region_name,macro_region,granularity,is_east_malaysia
+Central,Peninsular Malaysia,Sub-Region,0
+East,Peninsular Malaysia,Sub-Region,0
+Johor,Peninsular Malaysia,Sub-Region,0
+Kelantan & Terengganu,Peninsular Malaysia,Sub-Region,0
+North,Peninsular Malaysia,Sub-Region,0
+Pahang,Peninsular Malaysia,Sub-Region,0
+"Penang, Kedah & Perlis",Peninsular Malaysia,Sub-Region,0
+Peninsular Malaysia,Peninsular Malaysia,Macro-Region,0
+Perak,Peninsular Malaysia,Sub-Region,0
+"Selangor, Kuala Lumpur, Melaka & Negeri Sembilan",Peninsular Malaysia,Sub-Region,0
+Kota Kinabalu,Sabah,City,1
+Sabah,Sabah,State,1
+Sandakan,Sabah,City,1
+Tawau,Sabah,City,1
+Kuching,Sarawak,City,1
+Miri,Sarawak,City,1
+Sarawak,Sarawak,State,1
+Sibu,Sarawak,City,1
