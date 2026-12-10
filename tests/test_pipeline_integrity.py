@@ -196,7 +196,10 @@ def test_13_web_cube_json_schema_and_size():
     assert WEB_CUBE.exists()
     size_bytes = WEB_CUBE.stat().st_size
     assert size_bytes < 1_000_000, f"Web cube too large: {size_bytes} bytes"
-    cube = json.loads(WEB_CUBE.read_text(encoding="utf-8"))
+    def _reject_non_rfc_constant(c: str) -> None:
+        raise ValueError(f"Invalid non-RFC-8259 JSON constant: {c}")
+
+    cube = json.loads(WEB_CUBE.read_text(encoding="utf-8"), parse_constant=_reject_non_rfc_constant)
     for key in ("meta", "bciLookups", "bciMonthly", "bciCategoryLatest", "regionalSpread", "vopSummary", "statisticalLab", "forecastAndRecon"):
         assert key in cube
     assert cube["meta"]["reconPassed"] == 20

@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import json
+import math
 from pathlib import Path
+from typing import Any
 
 import duckdb
 import numpy as np
@@ -13,6 +15,27 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 DB_PATH = PROJECT_ROOT / "data" / "warehouse.duckdb"
 REPORT_DIR = PROJECT_ROOT / "outputs" / "reports"
 WEB_OUT = PROJECT_ROOT / "outputs" / "web" / "civil_interactive_cube.json"
+
+
+def _clean_json_value(obj: Any) -> Any:
+    """Recursively convert NaN/Inf/NA and numpy scalars into RFC-8259 JSON-safe primitives."""
+    if isinstance(obj, dict):
+        return {k: _clean_json_value(v) for k, v in obj.items()}
+    if isinstance(obj, (list, tuple)):
+        return [_clean_json_value(v) for v in obj]
+    if isinstance(obj, (np.integer,)):
+        return int(obj)
+    if isinstance(obj, (float, np.floating)):
+        val = float(obj)
+        return val if math.isfinite(val) else None
+    if obj is pd.NA or obj is pd.NaT:
+        return None
+    try:
+        if pd.isna(obj):
+            return None
+    except (TypeError, ValueError):
+        pass
+    return obj
 
 
 def export_web_cube() -> None:
@@ -268,7 +291,8 @@ def export_web_cube() -> None:
             },
         }
 
-        WEB_OUT.write_text(json.dumps(payload, separators=(",", ":")), encoding="utf-8")
+        clean_payload = _clean_json_value(payload)
+        WEB_OUT.write_text(json.dumps(clean_payload, separators=(",", ":"), allow_nan=False), encoding="utf-8")
         size_kb = WEB_OUT.stat().st_size / 1024.0
         print(f"[WEB] Exported {WEB_OUT} ({size_kb:.1f} KB)")
     finally:
